@@ -5,7 +5,7 @@ Estudante de **Engenharia da Computação no UNISAL** (conclusão prevista para 
 Meu foco é **automação e dados**: pegar um problema real (de uma empresa, da minha família, da minha comunidade) e transformar em um sistema que as pessoas usam de verdade.
 
 **Resultados em uso real:**
-- **Catálogo B2B (ProAventura):** cotação para revendedor de **mais de 1 hora para 10 a 15 minutos**.
+- **Catálogo B2B e Hub (ProAventura):** cotação para revendedor de **mais de 1 hora para 10 a 15 minutos**, e pré e pós-venda e assistência técnica fora das planilhas.
 - **Chamada da Crisma:** registrar a presença de um encontro de **10 a 15 minutos para 2 minutos**.
 - **Financeiro Familiar:** cerca de **1 hora passando gastos para planilha** virou sincronização **automática**, e a família acompanha as contas por um **agente no WhatsApp**.
 - **AP Consultório:** chamar os pacientes no WhatsApp de **cerca de 30 minutos para 2 minutos**, com agenda e pagamentos sob controle.
@@ -14,16 +14,18 @@ Meu foco é **automação e dados**: pegar um problema real (de uma empresa, da 
 
 ## Projetos em uso
 
-### Catálogo B2B — ProAventura
-**Problema:** a equipe comercial mandava PDF para cada revendedor que queria cotar um produto, e cada cotação levava mais de 1 hora.
-**Solução:** portal de cotação com login para revendedores e equipe, filtros, carrinho de cotação e painel interno.
-**Resultado:** a cotação caiu de **mais de 1 hora para 10 a 15 minutos** (cerca de 80% menos tempo), comparando o mesmo atendimento antes e depois do portal.
-**Arquitetura:** login pelo Supabase Auth (JWT); o PostgreSQL decide o acesso com Row Level Security, e o preço de revenda só sai do banco para revendedor aprovado. Integrações rodam no servidor (Edge Functions): estoque do ERP Bling via OAuth 2.0 e webhook com assinatura HMAC, e notificação de cotação por WhatsApp.
-**Qualidade:** mais de 60 testes automatizados (incluindo replays de webhook e SQL com permissões simuladas) rodando no GitHub Actions.
-**Stack:** JavaScript, PostgreSQL (Supabase), Edge Functions, Netlify.
-**Status:** em desenvolvimento, com uso piloto · código privado · [página pública do projeto](https://github.com/daniloptoledo/catalogo-proaventura)
+### Catálogo B2B e Hub — ProAventura
+**Problema:** a equipe comercial mandava PDF para cada revendedor que queria cotar um produto (mais de 1 hora por cotação), e o pré e pós-venda e a assistência técnica eram controlados em planilhas.
+**Solução:** dois sites no mesmo sistema. O **catálogo** dos revendedores tem login, filtros, carrinho de cotação e proposta em PDF. O **Hub** da equipe tem Assistência técnica (ordens e documentos de OS), Pré e Pós-venda com importação automática dos pedidos da loja virtual pela API da Tray, gestão do catálogo e permissões por sistema.
+**Resultado:** a cotação caiu de **mais de 1 hora para 10 a 15 minutos** (cerca de 80% menos tempo), e o pré e pós-venda saiu da planilha para o Hub.
+**Arquitetura:** dois Cloudflare Workers (catálogo e Hub) sobre um banco D1. Revendedor e equipe têm contas separadas, e toda rota confere sessão e permissão no servidor; o revendedor nunca vê estoque nem dados internos. Integrações: ERP Bling (estoque, só leitura), Tray (pedidos) e BotConversa (aviso de proposta no WhatsApp). Mensagens a clientes só saem por ação humana.
+**Qualidade:** testes automatizados de API cobrindo permissões, catálogo, pré e pós-venda e importações.
+**Stack:** JavaScript, SQL (Cloudflare D1), Cloudflare Workers. Custo de infraestrutura zero.
+**Status:** em produção · código privado · [página pública do projeto](https://github.com/daniloptoledo/catalogo-proaventura)
 
-![Catálogo B2B ProAventura — catálogo do revendedor com filtros, selos e cotação (produtos e preços fictícios)](assets/catalogo-capa.png)
+![Catálogo B2B ProAventura — catálogo do revendedor no computador e no celular (produtos e preços fictícios)](assets/catalogo-capa.png)
+
+![Hub ProAventura — ordens de serviço da Assistência técnica (dados fictícios)](assets/hub-capa.png)
 
 ### Sistema de Chamada da Crisma
 **Problema:** a presença dos jovens em encontros e missas era controlada em planilha, e cada chamada levava de 10 a 15 minutos.
