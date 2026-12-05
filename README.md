@@ -7,7 +7,7 @@ Meu foco é **automação e dados**: pegar um problema real (de uma empresa, da 
 **Resultados em uso real:**
 - **Catálogo B2B (ProAventura):** cotação para revendedor de **mais de 1 hora para 10 a 15 minutos**.
 - **Chamada da Crisma:** registrar a presença de um encontro de **10 a 15 minutos para 2 minutos**.
-- **Financeiro Familiar:** cerca de **1 hora passando gastos para planilha** virou sincronização **automática**.
+- **Financeiro Familiar:** cerca de **1 hora passando gastos para planilha** virou sincronização **automática**, e a família acompanha as contas por um **agente no WhatsApp**.
 - **AP Consultório:** chamar os pacientes no WhatsApp de **cerca de 30 minutos para 2 minutos**, com agenda e pagamentos sob controle.
 
 **Como eu trabalho:** desenvolvo em co-participação com agentes de IA. O Claude Code implementa em uma branch, o Codex revisa o código e eu reviso cada alteração, rodo os testes e só então autorizo o commit. Levanto os requisitos com quem vai usar, defino critérios de aceite e documento a arquitetura de cada projeto.
@@ -38,11 +38,11 @@ Meu foco é **automação e dados**: pegar um problema real (de uma empresa, da 
 
 ### Financeiro Familiar
 **Problema:** organizar as finanças da casa exigia cerca de 1 hora passando gastos e dados bancários para uma planilha.
-**Solução:** sincronização bancária diária via Open Finance, conciliação entre contas PF e PJ, detecção de transferências internas e duplicidades e projeção de fluxo de caixa.
+**Solução:** sincronização bancária diária via Open Finance, conciliação entre contas PF e PJ, detecção de transferências internas e duplicidades e projeção de fluxo de caixa. Um agente no WhatsApp avisa as contas, pergunta o que não conseguiu ligar sozinho e responde perguntas livres ("posso comprar?"), sem ninguém precisar abrir o app.
 **Resultado:** o lançamento manual de cerca de **1 hora virou automático**.
-**Arquitetura:** o navegador só calcula o que exibe; escritas críticas (baixa de pagamento, parcelas) são funções atômicas no PostgreSQL, protegidas por RLS; integrações bancárias e notificações rodam em rotas de servidor na Vercel. Nenhuma credencial bancária é armazenada.
-**Qualidade:** 274 testes automatizados e CI no GitHub Actions; backup diário cifrado.
-**Stack:** TypeScript, Next.js, PostgreSQL (Supabase), Vercel.
+**Arquitetura:** o navegador só calcula o que exibe; escritas críticas (baixa de pagamento, parcelas) são funções atômicas no PostgreSQL, protegidas por RLS; integrações bancárias e notificações rodam em rotas de servidor na Vercel. No WhatsApp, o webhook confere a assinatura da Meta e só aceita números da família; a IA (Claude) só lê, os valores são calculados no código e nada é gravado sem a pessoa tocar em "Sim". Nenhuma credencial bancária é armazenada.
+**Qualidade:** 282 testes automatizados e CI no GitHub Actions; backup diário cifrado.
+**Stack:** TypeScript, Next.js, PostgreSQL (Supabase), Vercel, WhatsApp Cloud API, Claude API.
 **Status:** em uso pela família · código privado
 
 ![Financeiro Familiar — visão do mês no computador e no celular (dados fictícios)](assets/financeiro-capa.png)
