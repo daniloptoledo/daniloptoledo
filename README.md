@@ -4,11 +4,18 @@ Estudante de **Engenharia da Computação no UNISAL** (conclusão prevista para 
 
 Meu foco é **automação e dados**: pegar um problema real (de uma empresa, da minha família, da minha comunidade) e transformar em um sistema que as pessoas usam de verdade.
 
+## Sistemas em uso, com vídeo de cada um
+
+Cinco sistemas rodando de verdade, com problema, prints e vídeo de menos de 1 minuto: **[github.com/daniloptoledo/sistemas-em-uso](https://github.com/daniloptoledo/sistemas-em-uso)**
+
+https://github.com/user-attachments/assets/12425e26-c12e-4ac8-a0d8-22cf42ebe63d
+
 **Resultados em uso real:**
 - **Catálogo B2B e Hub (ProAventura):** cotação para revendedor de **mais de 1 hora para 10 a 15 minutos**, e pré e pós-venda e assistência técnica fora das planilhas.
 - **Chamada da Crisma:** registrar a presença de um encontro de **10 a 15 minutos para 2 minutos**.
 - **Financeiro Familiar:** cerca de **1 hora passando gastos para planilha** virou sincronização **automática**, e a família acompanha as contas por um **agente no WhatsApp**.
 - **AP Consultório:** chamar os pacientes no WhatsApp de **cerca de 30 minutos para 2 minutos**, com agenda e pagamentos sob controle.
+- **Rango de Casa:** a família marca quem come em casa, quem leva marmita e quem come fora, e o número de pratos se ajusta sozinho.
 
 **Como eu trabalho:** desenvolvo em co-participação com agentes de IA. O Claude Code implementa em uma branch, o Codex revisa o código e eu reviso cada alteração, rodo os testes e só então autorizo o commit. Levanto os requisitos com quem vai usar, defino critérios de aceite e documento a arquitetura de cada projeto.
 
@@ -56,6 +63,15 @@ Meu foco é **automação e dados**: pegar um problema real (de uma empresa, da 
 **Arquitetura:** RLS por dono em todas as tabelas; envio de notificações por Edge Function protegida por segredo.
 **Stack:** React, TypeScript, PostgreSQL (Supabase), Web Push.
 **Status:** em uso · código privado (dados de saúde)
+
+### Rango de Casa
+**Problema:** numa casa em que cada um come num horário, ninguém sabe quantos pratos fazer, quem leva marmita nem o que acabou na despensa.
+**Solução:** app em que cada um marca se come em casa, leva marmita ou come fora. O número de pratos se ajusta, a lista do mercado separa cada item no setor certo e o cardápio da semana fica à vista de todos. No domingo, a Panelinha, mascote 3D do app, conta a retrospectiva da semana.
+**Arquitetura:** React e TypeScript no Cloudflare Workers, com banco SQL (D1). A mascote foi modelada no Blender e as cenas rodam como vídeo, para não travar no celular.
+**Stack:** React, TypeScript, Cloudflare Workers, SQL (D1).
+**Status:** em uso desde dez/2026 · código privado · [vídeo e prints](https://github.com/daniloptoledo/sistemas-em-uso#rango-de-casa)
+
+https://github.com/user-attachments/assets/ce7a3f93-f093-48a8-815a-a5740bfc7c5f
 
 ## Pausado
 
