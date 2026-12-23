@@ -51,9 +51,9 @@ Meu foco é **automação e dados**: pegar um problema real (de uma empresa, da 
 
 ### AP Consultório
 **Problema:** a psicóloga se perdia na agenda e levava cerca de 30 minutos para chamar os pacientes da semana.
-**Solução:** app instalável (PWA) de agenda, pacientes, evolução clínica e financeiro, com lembrete por notificação push e atalho para chamar o paciente no WhatsApp.
+**Solução:** app instalável (PWA) de agenda, pacientes e financeiro, com lembrete por notificação push e atalho para chamar o paciente no WhatsApp.
 **Resultado:** chamar os pacientes caiu de **cerca de 30 minutos para 2 minutos**; a agenda ficou organizada e dá para ver quem já pagou.
-**Arquitetura:** RLS por dono em todas as tabelas; prontuário só pode ser criado e lido, nunca editado ou apagado; envio de notificações por Edge Function protegida por segredo.
+**Arquitetura:** RLS por dono em todas as tabelas; envio de notificações por Edge Function protegida por segredo.
 **Stack:** React, TypeScript, PostgreSQL (Supabase), Web Push.
 **Status:** em uso · código privado (dados de saúde)
 
