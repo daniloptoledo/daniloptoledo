@@ -29,7 +29,7 @@ Cinco sistemas rodando de verdade, com problema, prints e vídeo de menos de 1 m
 **Stack:** JavaScript, SQL (Cloudflare D1), Cloudflare Workers. Custo de infraestrutura zero.
 **Status:** em produção · código privado · [página pública do projeto](https://github.com/daniloptoledo/catalogo-proaventura)
 
-![Hub ProAventura, início com o que está parado em cada setor (dados fictícios)](https://raw.githubusercontent.com/daniloptoledo/sistemas-em-uso/main/imagens/hub-inicio.png)
+![Hub ProAventura, início com o que está parado em cada setor (dados fictícios)](assets/hub-capa.png)
 
 https://github.com/user-attachments/assets/12425e26-c12e-4ac8-a0d8-22cf42ebe63d
 
@@ -42,7 +42,7 @@ https://github.com/user-attachments/assets/12425e26-c12e-4ac8-a0d8-22cf42ebe63d
 **Stack:** React, JavaScript, SQL (Cloudflare D1).
 **Status:** em uso desde out/2026 · código privado
 
-![Chamada da Crisma, grupos e chamada no celular (dados fictícios)](https://raw.githubusercontent.com/daniloptoledo/sistemas-em-uso/main/imagens/crisma-grupos.png)
+![Chamada da Crisma, grupos e chamada no celular (dados fictícios)](assets/crisma-capa.png)
 
 https://github.com/user-attachments/assets/49e68bdc-7f5b-4633-b379-af00d0a2383a
 
@@ -55,7 +55,7 @@ https://github.com/user-attachments/assets/49e68bdc-7f5b-4633-b379-af00d0a2383a
 **Stack:** TypeScript, Next.js, PostgreSQL (Supabase), Vercel, WhatsApp Cloud API, Claude API.
 **Status:** em uso pela família · código privado
 
-![Financeiro Familiar, tela Hoje com a previsão do mês (dados fictícios)](https://raw.githubusercontent.com/daniloptoledo/sistemas-em-uso/main/imagens/financeiro-hoje.png)
+![Financeiro Familiar, tela Hoje com a previsão do mês (dados fictícios)](assets/financeiro-capa.png)
 
 https://github.com/user-attachments/assets/84d5cb4a-4f25-46dc-8d8c-1d8728031013
 
@@ -67,7 +67,7 @@ https://github.com/user-attachments/assets/84d5cb4a-4f25-46dc-8d8c-1d8728031013
 **Stack:** React, TypeScript, PostgreSQL (Supabase), Web Push.
 **Status:** em uso · código privado (dados de saúde)
 
-![AP Consultório, agenda em página de caderno (dados fictícios)](https://raw.githubusercontent.com/daniloptoledo/sistemas-em-uso/main/imagens/consultorio-inicio.png)
+![AP Consultório, agenda em página de caderno (dados fictícios)](assets/consultorio-capa.png)
 
 https://github.com/user-attachments/assets/ca4419e4-7e1a-43fe-a328-dc2c20a64791
 
@@ -78,7 +78,7 @@ https://github.com/user-attachments/assets/ca4419e4-7e1a-43fe-a328-dc2c20a64791
 **Stack:** React, TypeScript, Cloudflare Workers, SQL (D1).
 **Status:** em uso desde dez/2026 · código privado · [vídeo e prints](https://github.com/daniloptoledo/sistemas-em-uso#rango-de-casa)
 
-![Rango de Casa, tela Hoje com quem come em casa, marmita ou fora (dados fictícios)](https://raw.githubusercontent.com/daniloptoledo/sistemas-em-uso/main/imagens/rango-hoje.png)
+![Rango de Casa, tela Hoje com quem come em casa, marmita ou fora (dados fictícios)](assets/rango-capa.png)
 
 https://github.com/user-attachments/assets/ce7a3f93-f093-48a8-815a-a5740bfc7c5f
 
