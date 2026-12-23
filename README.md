@@ -78,6 +78,8 @@ https://github.com/user-attachments/assets/ca4419e4-7e1a-43fe-a328-dc2c20a64791
 **Stack:** React, TypeScript, Cloudflare Workers, SQL (D1).
 **Status:** em uso desde dez/2026 · código privado · [vídeo e prints](https://github.com/daniloptoledo/sistemas-em-uso#rango-de-casa)
 
+![Rango de Casa, tela Hoje com quem come em casa, marmita ou fora (dados fictícios)](https://raw.githubusercontent.com/daniloptoledo/sistemas-em-uso/main/imagens/rango-hoje.png)
+
 https://github.com/user-attachments/assets/ce7a3f93-f093-48a8-815a-a5740bfc7c5f
 
 ## Pausado
