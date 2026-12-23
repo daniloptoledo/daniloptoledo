@@ -8,7 +8,6 @@ Meu foco é **automação e dados**: pegar um problema real (de uma empresa, da 
 
 Cinco sistemas rodando de verdade, com problema, prints e vídeo de menos de 1 minuto: **[github.com/daniloptoledo/sistemas-em-uso](https://github.com/daniloptoledo/sistemas-em-uso)**
 
-https://github.com/user-attachments/assets/12425e26-c12e-4ac8-a0d8-22cf42ebe63d
 
 **Resultados em uso real:**
 - **Catálogo B2B e Hub (ProAventura):** cotação para revendedor de **mais de 1 hora para 10 a 15 minutos**, e pré e pós-venda e assistência técnica fora das planilhas.
@@ -30,9 +29,9 @@ https://github.com/user-attachments/assets/12425e26-c12e-4ac8-a0d8-22cf42ebe63d
 **Stack:** JavaScript, SQL (Cloudflare D1), Cloudflare Workers. Custo de infraestrutura zero.
 **Status:** em produção · código privado · [página pública do projeto](https://github.com/daniloptoledo/catalogo-proaventura)
 
-![Catálogo B2B ProAventura — catálogo do revendedor no computador e no celular (produtos e preços fictícios)](assets/catalogo-capa.png)
+![Hub ProAventura, início com o que está parado em cada setor (dados fictícios)](https://raw.githubusercontent.com/daniloptoledo/sistemas-em-uso/main/imagens/hub-inicio.png)
 
-![Hub ProAventura — ordens de serviço da Assistência técnica (dados fictícios)](assets/hub-capa.png)
+https://github.com/user-attachments/assets/12425e26-c12e-4ac8-a0d8-22cf42ebe63d
 
 ### Sistema de Chamada da Crisma
 **Problema:** a presença dos jovens em encontros e missas era controlada em planilha, e cada chamada levava de 10 a 15 minutos.
@@ -43,7 +42,9 @@ https://github.com/user-attachments/assets/12425e26-c12e-4ac8-a0d8-22cf42ebe63d
 **Stack:** React, JavaScript, SQL (Cloudflare D1).
 **Status:** em uso desde out/2026 · código privado
 
-![Sistema de Chamada da Crisma — dashboard e chamada no celular (dados fictícios)](assets/crisma-capa.png)
+![Chamada da Crisma, grupos e chamada no celular (dados fictícios)](https://raw.githubusercontent.com/daniloptoledo/sistemas-em-uso/main/imagens/crisma-grupos.png)
+
+https://github.com/user-attachments/assets/49e68bdc-7f5b-4633-b379-af00d0a2383a
 
 ### Financeiro Familiar
 **Problema:** organizar as finanças da casa exigia cerca de 1 hora passando gastos e dados bancários para uma planilha.
@@ -54,7 +55,9 @@ https://github.com/user-attachments/assets/12425e26-c12e-4ac8-a0d8-22cf42ebe63d
 **Stack:** TypeScript, Next.js, PostgreSQL (Supabase), Vercel, WhatsApp Cloud API, Claude API.
 **Status:** em uso pela família · código privado
 
-![Financeiro Familiar — visão do mês no computador e no celular (dados fictícios)](assets/financeiro-capa.png)
+![Financeiro Familiar, tela Hoje com a previsão do mês (dados fictícios)](https://raw.githubusercontent.com/daniloptoledo/sistemas-em-uso/main/imagens/financeiro-hoje.png)
+
+https://github.com/user-attachments/assets/84d5cb4a-4f25-46dc-8d8c-1d8728031013
 
 ### AP Consultório
 **Problema:** a psicóloga se perdia na agenda e levava cerca de 30 minutos para chamar os pacientes da semana.
@@ -63,6 +66,10 @@ https://github.com/user-attachments/assets/12425e26-c12e-4ac8-a0d8-22cf42ebe63d
 **Arquitetura:** RLS por dono em todas as tabelas; envio de notificações por Edge Function protegida por segredo.
 **Stack:** React, TypeScript, PostgreSQL (Supabase), Web Push.
 **Status:** em uso · código privado (dados de saúde)
+
+![AP Consultório, agenda em página de caderno (dados fictícios)](https://raw.githubusercontent.com/daniloptoledo/sistemas-em-uso/main/imagens/consultorio-inicio.png)
+
+https://github.com/user-attachments/assets/ca4419e4-7e1a-43fe-a328-dc2c20a64791
 
 ### Rango de Casa
 **Problema:** numa casa em que cada um come num horário, ninguém sabe quantos pratos fazer, quem leva marmita nem o que acabou na despensa.
