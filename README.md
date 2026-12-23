@@ -15,15 +15,15 @@ Cinco sistemas rodando de verdade, com problema, prints e vídeo de menos de 1 m
 - **AP Consultório:** chamar os pacientes no WhatsApp de **cerca de 30 minutos para 2 minutos**, com agenda e pagamentos sob controle.
 - **Rango de Casa:** a família marca quem come em casa, quem leva marmita e quem come fora, e o número de pratos se ajusta sozinho.
 
-![Hub ProAventura (dados fictícios)](assets/hub-capa.png)
+[![Hub ProAventura (dados fictícios)](assets/hub-capa.png)](https://github.com/daniloptoledo/sistemas-em-uso#hub-proaventura)
 
-![Chamada da Crisma (dados fictícios)](assets/crisma-capa.png)
+[![Chamada da Crisma (dados fictícios)](assets/crisma-capa.png)](https://github.com/daniloptoledo/sistemas-em-uso#chamada-da-crisma)
 
-![Financeiro Familiar (dados fictícios)](assets/financeiro-capa.png)
+[![Financeiro Familiar (dados fictícios)](assets/financeiro-capa.png)](https://github.com/daniloptoledo/sistemas-em-uso#financeiro-familiar)
 
-![AP Consultório (dados fictícios)](assets/consultorio-capa.png)
+[![AP Consultório (dados fictícios)](assets/consultorio-capa.png)](https://github.com/daniloptoledo/sistemas-em-uso#ap-consultório)
 
-![Rango de Casa (dados fictícios)](assets/rango-capa.png)
+[![Rango de Casa (dados fictícios)](assets/rango-capa.png)](https://github.com/daniloptoledo/sistemas-em-uso#rango-de-casa)
 
 **Como eu trabalho:** desenvolvo em co-participação com agentes de IA. O Claude Code implementa em uma branch, o Codex revisa o código e eu reviso cada alteração, rodo os testes e só então autorizo o commit. Levanto os requisitos com quem vai usar, defino critérios de aceite e documento a arquitetura de cada projeto.
 
